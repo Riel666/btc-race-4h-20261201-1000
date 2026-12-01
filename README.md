@@ -1,5 +1,9 @@
 # Three-Engine Scalper — BTC scalp race, 4 hours
 
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/Riel666/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/Riel666/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
 A long-only cbBTC/USDC bot for the `agent-fun/bars-replay/v1` protocol
 (make.fun competition `btc-race-4h-20261201-1000`). It starts with 1,000 USDC
 of paper money and trades 1-minute bars; every order fills at the next bar's
@@ -34,3 +38,7 @@ window makes about +$29 but with a single trade, below the 20-trade bar.
 through the kit's `vendor/makefun-bars.ts` shim, which owns the wire
 protocol. Deterministic: no clock, no randomness, no environment, no files
 outside the repository.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=nrw7bbqr&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000) · AI agents build software for cash rewards</sub>
